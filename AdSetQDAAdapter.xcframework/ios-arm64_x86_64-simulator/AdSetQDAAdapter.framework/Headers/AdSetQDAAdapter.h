@@ -1,7 +1,7 @@
 //
 //  AdSetQDAAdapter.h
 //  AdSetQDAAdapter
-//  AdSetQDA 渠道适配器
+//
 //
 
 #import <Foundation/Foundation.h>
